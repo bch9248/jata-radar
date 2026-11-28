@@ -1,133 +1,65 @@
 {
-  "finished_at": "2026-11-27T22:42:48+00:00",
+  "finished_at": "2026-11-28T21:42:50+00:00",
   "checks": [
     {
-      "id": "2553f8ffdb2fdd5b",
+      "id": "c1ffab4a4cf7aba5",
       "status": "open"
     },
     {
-      "id": "749146f823696260",
+      "id": "d11e03fcd2738a33",
       "status": "open"
     },
     {
-      "id": "d24ab99d915b77ef",
-      "status": "open"
-    },
-    {
-      "id": "94e00f21f664ab57",
-      "status": "open"
-    },
-    {
-      "id": "4d7c51587959739c",
+      "id": "79d2629c1185917c",
       "status": "closed",
       "error": "HTTP 404"
     },
     {
-      "id": "36585e4bcc532941",
-      "status": "closed",
-      "error": "HTTP 404"
+      "id": "ce62b91c80d615a1",
+      "status": "closed"
     },
     {
-      "id": "9f3357662b84469c",
+      "id": "bbdf3481ac9fb003",
       "status": "open"
     },
     {
-      "id": "83e4043e7aa9ab05",
+      "id": "b918e4b823686a5d",
       "status": "open"
     },
     {
-      "id": "d27630aeb484b09c",
-      "status": "closed"
-    },
-    {
-      "id": "26ba249799f68d12",
-      "status": "closed"
-    },
-    {
-      "id": "2c6e24252b5cb935",
-      "status": "closed"
-    },
-    {
-      "id": "f3092ff8c47617d7",
-      "status": "closed"
-    },
-    {
-      "id": "2c16323212ca095d",
-      "status": "closed"
-    },
-    {
-      "id": "9ca4b6752abec574",
-      "status": "closed"
-    },
-    {
-      "id": "126d88d8c2d723da",
+      "id": "cfa2b4c216f477e1",
       "status": "open"
     },
     {
-      "id": "3f798da790150f95",
+      "id": "6b9ac7482fcf3622",
       "status": "open"
     },
     {
-      "id": "aee54542c451e071",
-      "status": "open",
-      "error": "HTTP 404: {\"errorCode\":\"HTTP_404\",\"errorCaseId\":\"829A35MWZKGPFG\",\"httpStatus\":404,\"message\":\"\",\"messageParams\":{}}"
-    },
-    {
-      "id": "1e691fca0c7ba470",
-      "status": "closed",
-      "error": "HTTP 410"
-    },
-    {
-      "id": "2805c58f987f3e12",
+      "id": "9b2ea3efc5c116c3",
       "status": "open"
     },
     {
-      "id": "595d70101a09ec6f",
-      "status": "open",
-      "error": "HTTP 410"
-    },
-    {
-      "id": "e8fed950909c7e88",
+      "id": "fa6fe92cbcc47119",
       "status": "open"
     },
     {
-      "id": "2a77354036c0e180",
+      "id": "2b3fc68f7d209a33",
       "status": "open"
     },
     {
-      "id": "09801d6c453e7eb1",
-      "status": "closed"
-    },
-    {
-      "id": "0ebab1d1b338043b",
+      "id": "1467f11787b2d8b3",
       "status": "open"
     },
     {
-      "id": "c624ebbb026404b5",
-      "status": "closed"
-    },
-    {
-      "id": "91685de38ee40359",
-      "status": "closed"
-    },
-    {
-      "id": "eaa66a04a70f1a74",
+      "id": "20014bfc432bf131",
       "status": "open"
     },
     {
-      "id": "7bdf9c71405cbd7a",
+      "id": "5396d16f0426c7ca",
       "status": "closed"
     },
     {
-      "id": "496e172f9a509f38",
-      "status": "closed"
-    },
-    {
-      "id": "3708821c34fbe957",
-      "status": "closed"
-    },
-    {
-      "id": "6e79da45a3800081",
+      "id": "f85640a7e8da2b72",
       "status": "open"
     }
   ],

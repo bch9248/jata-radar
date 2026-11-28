@@ -9,7 +9,7 @@
 <p align="center">
   <img height="20" alt="Countries: Japan / Taiwan" src="https://img.shields.io/badge/Countries-Japan%20%2F%20Taiwan-22c55e?style=flat" />
   <img height="20" alt="Open roles: 8" src="https://img.shields.io/badge/Open%20roles-8-60a5fa?style=flat" />
-  <img height="20" alt="Updated: 2026-11-27" src="https://img.shields.io/badge/Updated-2026--11--27-f97316?style=flat" />
+  <img height="20" alt="Updated: 2026-11-28" src="https://img.shields.io/badge/Updated-2026--11--28-f97316?style=flat" />
   <img height="20" alt="License: MIT" src="https://img.shields.io/badge/License-MIT-eab308?style=flat" />
 </p>
 
@@ -155,31 +155,31 @@ Only roles whose title or job description states a summer 2027 internship are li
 | speedyapply-international | ok | 30 | — |
 | dreamwork-taiwan | ok | 64 | — |
 | tw-swe | ok | 9 | — |
-| tw-ml | ok | 0 | — |
+| tw-ml | ok | 1 | — |
 | tw-cn-swe | ok | 1 | — |
 | tw-cn-ai | ok | 1 | — |
 | 104-swe | ok | 10 | — |
 | 104-ai | ok | 9 | — |
-| cake | ok | 5 | — |
+| cake | ok | 6 | — |
 | yourator | ok | 10 | — |
 | google-tw | ok | 10 | — |
-| line-tw | ok | 7 | — |
+| line-tw | ok | 6 | — |
 | amazon-tw | ok | 10 | — |
 | taiwan-companies | ok | 0 | — |
-| jp-swe | ok | 3 | — |
+| jp-swe | ok | 4 | — |
 | jp-ml | ok | 3 | — |
 | jp-local-swe | ok | 0 | — |
 | jp-local-ml | ok | 1 | — |
 | mercari | ok | 2 | — |
 | pfn | ok | 3 | — |
 | rakuten | ok | 0 | — |
-| sony | ok | 6 | — |
+| sony | ok | 5 | — |
 | wantedly | ok | 10 | — |
 | japan-dev | ok | 10 | — |
 | tokyodev | ok | 10 | — |
 | jp-global | ok | 5 | — |
 
-Last sync: 2026-11-27T22:41:32+00:00 · requests: 121
+Last sync: 2026-11-28T21:42:28+00:00 · requests: 106
 
 </details>
 
