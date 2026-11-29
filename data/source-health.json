@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-11-28T21:40:21+00:00",
+  "started_at": "2026-11-29T21:40:30+00:00",
   "sources": [
     {
       "id": "nvidia",
@@ -28,7 +28,7 @@
     {
       "id": "dreamwork-taiwan",
       "status": "ok",
-      "candidates": 64,
+      "candidates": 54,
       "error": ""
     }
   ],
@@ -41,7 +41,7 @@
     {
       "id": "tw-ml",
       "status": "ok",
-      "candidates": 1
+      "candidates": 2
     },
     {
       "id": "tw-cn-swe",
@@ -66,7 +66,7 @@
     {
       "id": "cake",
       "status": "ok",
-      "candidates": 6
+      "candidates": 5
     },
     {
       "id": "yourator",
@@ -101,12 +101,12 @@
     {
       "id": "jp-ml",
       "status": "ok",
-      "candidates": 3
+      "candidates": 4
     },
     {
       "id": "jp-local-swe",
       "status": "ok",
-      "candidates": 0
+      "candidates": 1
     },
     {
       "id": "jp-local-ml",
@@ -156,11 +156,15 @@
   ],
   "detail_errors": [
     {
-      "id": "1495ee9d577d4214",
+      "id": "ddb4bed2d1a5e081",
       "error": "HTTP 404"
     },
     {
-      "id": "ddb4bed2d1a5e081",
+      "id": "4061908c5ae6b3d5",
+      "error": "HTTP 404"
+    },
+    {
+      "id": "08683954223922bb",
       "error": "HTTP 404"
     },
     {
@@ -200,10 +204,6 @@
       "error": "robots.txt disallows page fetching"
     },
     {
-      "id": "1d55f944cf48426e",
-      "error": "robots.txt disallows page fetching"
-    },
-    {
       "id": "3198af93152b89c3",
       "error": "HTTP 404"
     },
@@ -213,10 +213,6 @@
     },
     {
       "id": "010ac998ee0bd54b",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "c8464612f26f87d7",
       "error": "HTTP 403"
     },
     {
@@ -236,6 +232,10 @@
       "error": "HTTP 403"
     },
     {
+      "id": "afc3a222d8d29223",
+      "error": "HTTP 403"
+    },
+    {
       "id": "1aaedb21aea3d29f",
       "error": "HTTP 403"
     },
@@ -250,6 +250,10 @@
     {
       "id": "7035119aa5748cdb",
       "error": "HTTP 403"
+    },
+    {
+      "id": "7882cb553db42905",
+      "error": "robots.txt disallows page fetching"
     },
     {
       "id": "85fc39ba30467c36",
@@ -292,19 +296,19 @@
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
+      "id": "58c692ac5e0645ed",
+      "error": "robots.txt unavailable; page fetch skipped"
+    },
+    {
       "id": "3920ca8ac7b0b744",
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
-      "id": "9f5f080529a0447f",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "559d949c0ef6d515",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
       "id": "a5d6f9980b1fa717",
+      "error": "robots.txt unavailable; page fetch skipped"
+    },
+    {
+      "id": "93d7c6643ef310d8",
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
@@ -314,12 +318,16 @@
     {
       "id": "9b28714e718fed61",
       "error": "robots.txt unavailable; page fetch skipped"
+    },
+    {
+      "id": "1495ee9d577d4214",
+      "error": "HTTP 404"
     }
   ],
-  "finished_at": "2026-11-28T21:42:28+00:00",
-  "requests": 106,
-  "new_jobs": 1,
-  "detail_candidates": 49,
-  "details_attempted": 49,
+  "finished_at": "2026-11-29T21:42:20+00:00",
+  "requests": 99,
+  "new_jobs": 3,
+  "detail_candidates": 46,
+  "details_attempted": 46,
   "details_deferred": 0
 }
