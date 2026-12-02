@@ -9,7 +9,7 @@
 <p align="center">
   <img height="20" alt="Countries: Japan / Taiwan" src="https://img.shields.io/badge/Countries-Japan%20%2F%20Taiwan-22c55e?style=flat" />
   <img height="20" alt="Open roles: 8" src="https://img.shields.io/badge/Open%20roles-8-60a5fa?style=flat" />
-  <img height="20" alt="Updated: 2026-12-01" src="https://img.shields.io/badge/Updated-2026--12--01-f97316?style=flat" />
+  <img height="20" alt="Updated: 2026-12-02" src="https://img.shields.io/badge/Updated-2026--12--02-f97316?style=flat" />
   <img height="20" alt="License: MIT" src="https://img.shields.io/badge/License-MIT-eab308?style=flat" />
 </p>
 
@@ -27,7 +27,7 @@
 - [MLE / AI — Machine Learning & AI](./job-postings/mle_ai.md) — 0 opportunities
 - [Other Engineering](./job-postings/other.md) — 3 opportunities
 - [Closed](./job-postings/archive.md) — 72 listings
-- [Not stated as summer 2027](./job-postings/not-summer.md) — 209 internships hidden from the list
+- [Not stated as summer 2027](./job-postings/not-summer.md) — 212 internships hidden from the list
 
 Only roles whose title or job description states a summer 2027 internship are listed. Date is the employer's posting date when published, otherwise the day this tracker first found the role.
 
@@ -64,7 +64,7 @@ Only roles whose title or job description states a summer 2027 internship are li
       <td width="180" align="left" valign="top">NVIDIA</td>
       <td width="420" align="left" valign="top">System Software Engineering Intern, GPU and SOC - Summer 2027<br /><img height="18" alt="summer 2027" src="https://img.shields.io/badge/summer%202027-22c55e?style=plastic" /></td>
       <td width="180" align="left" valign="top">🇹🇼 Taiwan, Taipei</td>
-      <td width="120" align="left" valign="top"><a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Taipei/System-Software-Engineering-Intern--GPU-and-SOC---Summer-2027_JR2026406"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top"><a href="https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Taiwan-Taipei/System-Software-Engineering-Intern--GPU-and-SOC---Summer-2027_JR2026406"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Oct 12</td>
     </tr>
     <tr>
@@ -135,7 +135,7 @@ Only roles whose title or job description states a summer 2027 internship are li
       <td width="120" align="left" valign="top">Oct 22</td>
     </tr>
     <tr>
-      <td width="180" align="left" valign="top">NVIDIA</td>
+      <td width="180" align="left" valign="top">Nvidia</td>
       <td width="420" align="left" valign="top">VLSI Physical Design CAD Intern - Summer 2027</td>
       <td width="180" align="left" valign="top">🇹🇼 Taiwan, Hsinchu</td>
       <td width="120" align="left" valign="top"><a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/VLSI-Physical-Design-CAD-Intern---Summer-2027_JR2025048"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
@@ -149,37 +149,37 @@ Only roles whose title or job description states a summer 2027 internship are li
 
 | Source | Last result | Candidates | Note |
 |---|---|---|---|
-| nvidia | truncated | 88 | Pagination limit reached; increase max_pages |
-| rakuten | truncated | 0 | Pagination limit reached; increase max_pages |
-| sony-japan | ok | 9 | — |
-| speedyapply-international | ok | 30 | — |
-| dreamwork-taiwan | ok | 53 | — |
+| nvidia | error | 0 | HTTP 429 |
+| rakuten | error | 0 | HTTP 429 |
+| sony-japan | error | 0 | HTTP 429 |
+| speedyapply-international | ok | 26 | — |
+| dreamwork-taiwan | ok | 56 | — |
 | tw-swe | ok | 9 | — |
-| tw-ml | ok | 1 | — |
+| tw-ml | ok | 2 | — |
 | tw-cn-swe | ok | 2 | — |
 | tw-cn-ai | ok | 1 | — |
 | 104-swe | ok | 9 | — |
-| 104-ai | ok | 10 | — |
+| 104-ai | ok | 9 | — |
 | cake | ok | 7 | — |
 | yourator | ok | 10 | — |
 | google-tw | ok | 10 | — |
-| line-tw | ok | 6 | — |
+| line-tw | ok | 7 | — |
 | amazon-tw | ok | 10 | — |
 | taiwan-companies | ok | 0 | — |
-| jp-swe | ok | 3 | — |
+| jp-swe | ok | 4 | — |
 | jp-ml | ok | 3 | — |
 | jp-local-swe | ok | 1 | — |
 | jp-local-ml | ok | 1 | — |
 | mercari | ok | 2 | — |
 | pfn | ok | 3 | — |
 | rakuten | ok | 0 | — |
-| sony | ok | 6 | — |
+| sony | ok | 5 | — |
 | wantedly | ok | 10 | — |
 | japan-dev | ok | 10 | — |
 | tokyodev | ok | 10 | — |
 | jp-global | ok | 3 | — |
 
-Last sync: 2026-12-01T04:39:56+00:00 · requests: 109
+Last sync: 2026-12-02T12:27:23+00:00 · requests: 165
 
 </details>
 
