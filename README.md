@@ -9,7 +9,7 @@
 <p align="center">
   <img height="20" alt="Countries: Japan / Taiwan" src="https://img.shields.io/badge/Countries-Japan%20%2F%20Taiwan-22c55e?style=flat" />
   <img height="20" alt="Open roles: 8" src="https://img.shields.io/badge/Open%20roles-8-60a5fa?style=flat" />
-  <img height="20" alt="Updated: 2026-12-05" src="https://img.shields.io/badge/Updated-2026--12--05-f97316?style=flat" />
+  <img height="20" alt="Updated: 2026-12-06" src="https://img.shields.io/badge/Updated-2026--12--06-f97316?style=flat" />
   <img height="20" alt="License: MIT" src="https://img.shields.io/badge/License-MIT-eab308?style=flat" />
 </p>
 
@@ -27,7 +27,7 @@
 - [MLE / AI — Machine Learning & AI](./job-postings/mle_ai.md) — 0 opportunities
 - [Other Engineering](./job-postings/other.md) — 3 opportunities
 - [Closed](./job-postings/archive.md) — 81 listings
-- [Not stated as summer 2027](./job-postings/not-summer.md) — 214 internships hidden from the list
+- [Not stated as summer 2027](./job-postings/not-summer.md) — 215 internships hidden from the list
 
 Only roles whose title or job description states a summer 2027 internship are listed. Date is the employer's posting date when published, otherwise the day this tracker first found the role.
 
@@ -152,21 +152,21 @@ Only roles whose title or job description states a summer 2027 internship are li
 | nvidia | error | 0 | HTTP 429 |
 | rakuten | error | 0 | HTTP 429 |
 | sony-japan | error | 0 | HTTP 429 |
-| speedyapply-international | ok | 23 | — |
-| dreamwork-taiwan | ok | 58 | — |
-| tw-swe | ok | 9 | — |
+| speedyapply-international | ok | 24 | — |
+| dreamwork-taiwan | ok | 54 | — |
+| tw-swe | ok | 8 | — |
 | tw-ml | ok | 2 | — |
 | tw-cn-swe | ok | 2 | — |
 | tw-cn-ai | ok | 1 | — |
 | 104-swe | ok | 10 | — |
-| 104-ai | ok | 10 | — |
+| 104-ai | ok | 9 | — |
 | cake | ok | 7 | — |
 | yourator | ok | 10 | — |
 | google-tw | ok | 10 | — |
 | line-tw | ok | 7 | — |
 | amazon-tw | ok | 10 | — |
 | taiwan-companies | ok | 0 | — |
-| jp-swe | ok | 3 | — |
+| jp-swe | ok | 4 | — |
 | jp-ml | ok | 2 | — |
 | jp-local-swe | ok | 1 | — |
 | jp-local-ml | ok | 1 | — |
@@ -179,7 +179,7 @@ Only roles whose title or job description states a summer 2027 internship are li
 | tokyodev | ok | 10 | — |
 | jp-global | ok | 2 | — |
 
-Last sync: 2026-12-05T21:53:35+00:00 · requests: 112
+Last sync: 2026-12-06T21:48:57+00:00 · requests: 90
 
 </details>
 
