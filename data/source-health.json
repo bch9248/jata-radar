@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-06T21:47:09+00:00",
+  "started_at": "2026-12-08T03:28:09+00:00",
   "sources": [
     {
       "id": "nvidia",
@@ -28,7 +28,7 @@
     {
       "id": "dreamwork-taiwan",
       "status": "ok",
-      "candidates": 54,
+      "candidates": 56,
       "error": ""
     }
   ],
@@ -36,17 +36,17 @@
     {
       "id": "tw-swe",
       "status": "ok",
-      "candidates": 8
+      "candidates": 9
     },
     {
       "id": "tw-ml",
       "status": "ok",
-      "candidates": 2
+      "candidates": 0
     },
     {
       "id": "tw-cn-swe",
       "status": "ok",
-      "candidates": 2
+      "candidates": 3
     },
     {
       "id": "tw-cn-ai",
@@ -91,7 +91,7 @@
     {
       "id": "taiwan-companies",
       "status": "ok",
-      "candidates": 0
+      "candidates": 2
     },
     {
       "id": "jp-swe",
@@ -101,17 +101,17 @@
     {
       "id": "jp-ml",
       "status": "ok",
-      "candidates": 2
+      "candidates": 3
     },
     {
       "id": "jp-local-swe",
       "status": "ok",
-      "candidates": 1
+      "candidates": 3
     },
     {
       "id": "jp-local-ml",
       "status": "ok",
-      "candidates": 1
+      "candidates": 3
     },
     {
       "id": "mercari",
@@ -151,10 +151,30 @@
     {
       "id": "jp-global",
       "status": "ok",
-      "candidates": 2
+      "candidates": 3
     }
   ],
   "detail_errors": [
+    {
+      "id": "2673888fa7cb5e0c",
+      "error": "robots.txt unavailable; page fetch skipped"
+    },
+    {
+      "id": "8cfc7fa5ce680746",
+      "error": "robots.txt unavailable; page fetch skipped"
+    },
+    {
+      "id": "686473fa8a435669",
+      "error": "robots.txt unavailable; page fetch skipped"
+    },
+    {
+      "id": "899fa1a1947726c7",
+      "error": "robots.txt unavailable; page fetch skipped"
+    },
+    {
+      "id": "08982eede02497ce",
+      "error": "robots.txt unavailable; page fetch skipped"
+    },
     {
       "id": "3920ca8ac7b0b744",
       "error": "robots.txt unavailable; page fetch skipped"
@@ -164,7 +184,7 @@
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
-      "id": "4dbf3b96ae9fbc2b",
+      "id": "6d444b99eb1dcba8",
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
@@ -176,7 +196,7 @@
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
-      "id": "c5421f2f63b7afc5",
+      "id": "aebc5c61020a9ff3",
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
@@ -184,11 +204,11 @@
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
-      "id": "1495ee9d577d4214",
-      "error": "HTTP 403"
+      "id": "430cb1b5a0b76021",
+      "error": "HTTP 404"
     },
     {
-      "id": "a9283dcefc892b38",
+      "id": "1495ee9d577d4214",
       "error": "HTTP 403"
     },
     {
@@ -200,15 +220,11 @@
       "error": "HTTP 403"
     },
     {
-      "id": "5dae11476bb1da2d",
-      "error": "HTTP 403"
-    },
-    {
       "id": "15fa11f08a3ac683",
       "error": "HTTP 403"
     },
     {
-      "id": "08683954223922bb",
+      "id": "5033cc6d01475bbf",
       "error": "HTTP 403"
     },
     {
@@ -220,7 +236,7 @@
       "error": "robots.txt disallows page fetching"
     },
     {
-      "id": "a30c55cac2658556",
+      "id": "af44feaf91644d54",
       "error": "robots.txt disallows page fetching"
     },
     {
@@ -256,7 +272,7 @@
       "error": "HTTP 404"
     },
     {
-      "id": "f71cf21b56105ae4",
+      "id": "c8464612f26f87d7",
       "error": "HTTP 403"
     },
     {
@@ -268,7 +284,15 @@
       "error": "HTTP 403"
     },
     {
-      "id": "16ef2b3fc21eca8c",
+      "id": "354e5dc4fb677c37",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "73602dd1cef2c1b1",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "afc3a222d8d29223",
       "error": "HTTP 403"
     },
     {
@@ -276,11 +300,7 @@
       "error": "HTTP 403"
     },
     {
-      "id": "1aaedb21aea3d29f",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "476e7144632f1a27",
+      "id": "d5723f298d0f2b62",
       "error": "HTTP 403"
     },
     {
@@ -288,15 +308,35 @@
       "error": "HTTP 403"
     },
     {
+      "id": "da6edfc62df7d9e5",
+      "error": "robots.txt unavailable; page fetch skipped"
+    },
+    {
       "id": "46f7fce7271eead8",
       "error": "robots.txt unavailable; page fetch skipped"
+    },
+    {
+      "id": "fc819c23a78a92b7",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "7ebdb9fc46b9ca9c",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "663766340f16e533",
+      "error": "HTTP 403"
+    },
+    {
+      "id": "16bb52a82ef842c4",
+      "error": "HTTP 403"
     },
     {
       "id": "107aea95c9f3206a",
       "error": "HTTP 403"
     },
     {
-      "id": "fc883c842b3baa4d",
+      "id": "3cf859855b6da3f9",
       "error": "HTTP 403"
     },
     {
@@ -308,20 +348,8 @@
       "error": "DNS resolution failed"
     },
     {
-      "id": "9d2c81f571e7c1bc",
-      "error": "robots.txt disallows page fetching"
-    },
-    {
-      "id": "07209a4b4247ae1a",
-      "error": "robots.txt disallows page fetching"
-    },
-    {
-      "id": "c1cd3d4663b497c8",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "f4106313326fa135",
-      "error": "robots.txt unavailable; page fetch skipped"
+      "id": "b850d09df04d9dad",
+      "error": "DNS resolution failed"
     },
     {
       "id": "2224c1b901bba87f",
@@ -330,32 +358,12 @@
     {
       "id": "17ba8dcd5d78b799",
       "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "85c836418df7b8cb",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "2673888fa7cb5e0c",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "686473fa8a435669",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "899fa1a1947726c7",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "58c692ac5e0645ed",
-      "error": "robots.txt unavailable; page fetch skipped"
     }
   ],
-  "finished_at": "2026-12-06T21:48:57+00:00",
-  "requests": 90,
-  "new_jobs": 2,
-  "detail_candidates": 54,
-  "details_attempted": 54,
+  "finished_at": "2026-12-08T03:30:12+00:00",
+  "requests": 99,
+  "new_jobs": 10,
+  "detail_candidates": 61,
+  "details_attempted": 61,
   "details_deferred": 0
 }

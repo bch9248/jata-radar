@@ -9,7 +9,7 @@
 <p align="center">
   <img height="20" alt="Countries: Japan / Taiwan" src="https://img.shields.io/badge/Countries-Japan%20%2F%20Taiwan-22c55e?style=flat" />
   <img height="20" alt="Open roles: 8" src="https://img.shields.io/badge/Open%20roles-8-60a5fa?style=flat" />
-  <img height="20" alt="Updated: 2026-12-06" src="https://img.shields.io/badge/Updated-2026--12--06-f97316?style=flat" />
+  <img height="20" alt="Updated: 2026-12-08" src="https://img.shields.io/badge/Updated-2026--12--08-f97316?style=flat" />
   <img height="20" alt="License: MIT" src="https://img.shields.io/badge/License-MIT-eab308?style=flat" />
 </p>
 
@@ -26,8 +26,8 @@
 - [SWE — Software Engineering](./job-postings/swe.md) — 5 opportunities
 - [MLE / AI — Machine Learning & AI](./job-postings/mle_ai.md) — 0 opportunities
 - [Other Engineering](./job-postings/other.md) — 3 opportunities
-- [Closed](./job-postings/archive.md) — 81 listings
-- [Not stated as summer 2027](./job-postings/not-summer.md) — 215 internships hidden from the list
+- [Closed](./job-postings/archive.md) — 85 listings
+- [Not stated as summer 2027](./job-postings/not-summer.md) — 218 internships hidden from the list
 
 Only roles whose title or job description states a summer 2027 internship are listed. Date is the employer's posting date when published, otherwise the day this tracker first found the role.
 
@@ -153,10 +153,10 @@ Only roles whose title or job description states a summer 2027 internship are li
 | rakuten | error | 0 | HTTP 429 |
 | sony-japan | error | 0 | HTTP 429 |
 | speedyapply-international | ok | 24 | — |
-| dreamwork-taiwan | ok | 54 | — |
-| tw-swe | ok | 8 | — |
-| tw-ml | ok | 2 | — |
-| tw-cn-swe | ok | 2 | — |
+| dreamwork-taiwan | ok | 56 | — |
+| tw-swe | ok | 9 | — |
+| tw-ml | ok | 0 | — |
+| tw-cn-swe | ok | 3 | — |
 | tw-cn-ai | ok | 1 | — |
 | 104-swe | ok | 10 | — |
 | 104-ai | ok | 9 | — |
@@ -165,11 +165,11 @@ Only roles whose title or job description states a summer 2027 internship are li
 | google-tw | ok | 10 | — |
 | line-tw | ok | 7 | — |
 | amazon-tw | ok | 10 | — |
-| taiwan-companies | ok | 0 | — |
+| taiwan-companies | ok | 2 | — |
 | jp-swe | ok | 4 | — |
-| jp-ml | ok | 2 | — |
-| jp-local-swe | ok | 1 | — |
-| jp-local-ml | ok | 1 | — |
+| jp-ml | ok | 3 | — |
+| jp-local-swe | ok | 3 | — |
+| jp-local-ml | ok | 3 | — |
 | mercari | ok | 2 | — |
 | pfn | ok | 3 | — |
 | rakuten | ok | 0 | — |
@@ -177,9 +177,9 @@ Only roles whose title or job description states a summer 2027 internship are li
 | wantedly | ok | 10 | — |
 | japan-dev | ok | 10 | — |
 | tokyodev | ok | 10 | — |
-| jp-global | ok | 2 | — |
+| jp-global | ok | 3 | — |
 
-Last sync: 2026-12-06T21:48:57+00:00 · requests: 90
+Last sync: 2026-12-08T03:30:12+00:00 · requests: 99
 
 </details>
 

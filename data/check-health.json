@@ -1,23 +1,5 @@
 {
-  "finished_at": "2026-12-06T21:49:04+00:00",
-  "checks": [
-    {
-      "id": "9d509aaf58e0bc5f",
-      "status": "closed"
-    },
-    {
-      "id": "05dd545e548ae019",
-      "status": "closed"
-    },
-    {
-      "id": "4061908c5ae6b3d5",
-      "status": "open",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "a150cc8becb8e161",
-      "status": "open"
-    }
-  ],
+  "finished_at": "2026-12-08T03:30:12+00:00",
+  "checks": [],
   "deferred": 0
 }
