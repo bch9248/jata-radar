@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-11T07:04:33+00:00",
+  "started_at": "2026-12-12T07:01:39+00:00",
   "sources": [
     {
       "id": "nvidia",
@@ -28,7 +28,7 @@
     {
       "id": "dreamwork-taiwan",
       "status": "ok",
-      "candidates": 56,
+      "candidates": 49,
       "error": ""
     }
   ],
@@ -46,7 +46,7 @@
     {
       "id": "tw-cn-swe",
       "status": "ok",
-      "candidates": 3
+      "candidates": 2
     },
     {
       "id": "tw-cn-ai",
@@ -96,7 +96,7 @@
     {
       "id": "jp-swe",
       "status": "ok",
-      "candidates": 4
+      "candidates": 6
     },
     {
       "id": "jp-ml",
@@ -111,7 +111,7 @@
     {
       "id": "jp-local-ml",
       "status": "ok",
-      "candidates": 3
+      "candidates": 2
     },
     {
       "id": "mercari",
@@ -151,61 +151,21 @@
     {
       "id": "jp-global",
       "status": "ok",
-      "candidates": 3
+      "candidates": 4
     }
   ],
   "detail_errors": [
     {
-      "id": "895aba4f00d1de8c",
-      "error": "HTTP 404"
-    },
-    {
-      "id": "85fc39ba30467c36",
-      "error": "DNS resolution failed"
-    },
-    {
-      "id": "b850d09df04d9dad",
-      "error": "DNS resolution failed"
-    },
-    {
-      "id": "77f2456b27288960",
+      "id": "bf5d9e720a16a953",
       "error": "HTTP 429"
     },
     {
-      "id": "11a59334af3b1d8f",
+      "id": "a985fcedbdeea03f",
       "error": "HTTP 429"
     },
     {
-      "id": "378c70f80987d435",
+      "id": "9d02b3cb8111e5ae",
       "error": "HTTP 429"
-    },
-    {
-      "id": "117874c64b6d9b3f",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "37a1c8a728554acb",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "ee63723620e6698e",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "dc2572414357c828",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "32923327ffbb3de6",
-      "error": "HTTP 403: {\"errorCode\":\"S22\",\"errorCaseId\":\"44BB6EMXIN7DJV\",\"httpStatus\":403,\"message\":\"permission denied\",\"messageParams\":{}}"
-    },
-    {
-      "id": "423f77cb9c78bbf3",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "896caf183dbc8615",
-      "error": "robots.txt disallows page fetching"
     },
     {
       "id": "c1cd3d4663b497c8",
@@ -224,7 +184,7 @@
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
-      "id": "899fa1a1947726c7",
+      "id": "08982eede02497ce",
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
@@ -237,10 +197,6 @@
     },
     {
       "id": "8354ee1bc2e9f435",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "6d444b99eb1dcba8",
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
@@ -257,10 +213,6 @@
     },
     {
       "id": "a474c46db7767452",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "9b28714e718fed61",
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
@@ -284,7 +236,11 @@
       "error": "robots.txt disallows page fetching"
     },
     {
-      "id": "a30c55cac2658556",
+      "id": "168219724cbe7cd2",
+      "error": "robots.txt disallows page fetching"
+    },
+    {
+      "id": "af44feaf91644d54",
       "error": "robots.txt disallows page fetching"
     },
     {
@@ -308,11 +264,11 @@
       "error": "robots.txt disallows page fetching"
     },
     {
-      "id": "4b67744abe2f4b8a",
+      "id": "d4630cfc58f40971",
       "error": "robots.txt disallows page fetching"
     },
     {
-      "id": "d4630cfc58f40971",
+      "id": "f6711366c23247db",
       "error": "robots.txt disallows page fetching"
     },
     {
@@ -386,12 +342,28 @@
     {
       "id": "7035119aa5748cdb",
       "error": "HTTP 403"
+    },
+    {
+      "id": "5c13887c60e5d6df",
+      "error": "DNS resolution failed"
+    },
+    {
+      "id": "85fc39ba30467c36",
+      "error": "DNS resolution failed"
+    },
+    {
+      "id": "b850d09df04d9dad",
+      "error": "DNS resolution failed"
+    },
+    {
+      "id": "26572a77f43ea7ae",
+      "error": "HTTP 429"
     }
   ],
-  "finished_at": "2026-12-11T07:08:00+00:00",
-  "requests": 153,
-  "new_jobs": 4,
-  "detail_candidates": 81,
-  "details_attempted": 81,
+  "finished_at": "2026-12-12T07:04:29+00:00",
+  "requests": 126,
+  "new_jobs": 2,
+  "detail_candidates": 66,
+  "details_attempted": 66,
   "details_deferred": 0
 }
