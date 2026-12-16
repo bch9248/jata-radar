@@ -27,7 +27,7 @@
 - [MLE / AI — Machine Learning & AI](./job-postings/mle_ai.md) — 0 opportunities
 - [Other Engineering](./job-postings/other.md) — 3 opportunities
 - [Closed](./job-postings/archive.md) — 86 listings
-- [Not stated as summer 2027](./job-postings/not-summer.md) — 243 internships hidden from the list
+- [Not stated as summer 2027](./job-postings/not-summer.md) — 244 internships hidden from the list
 
 Only roles whose title or job description states a summer 2027 internship are listed. Date is the employer's posting date when published, otherwise the day this tracker first found the role.
 
@@ -157,10 +157,10 @@ Only roles whose title or job description states a summer 2027 internship are li
 | tw-swe | ok | 9 | — |
 | tw-ml | ok | 0 | — |
 | tw-cn-swe | ok | 2 | — |
-| tw-cn-ai | ok | 1 | — |
+| tw-cn-ai | ok | 2 | — |
 | 104-swe | ok | 10 | — |
 | 104-ai | ok | 9 | — |
-| cake | ok | 8 | — |
+| cake | ok | 7 | — |
 | yourator | ok | 10 | — |
 | google-tw | ok | 10 | — |
 | line-tw | ok | 8 | — |
@@ -168,8 +168,8 @@ Only roles whose title or job description states a summer 2027 internship are li
 | taiwan-companies | ok | 1 | — |
 | jp-swe | ok | 3 | — |
 | jp-ml | ok | 5 | — |
-| jp-local-swe | ok | 0 | — |
-| jp-local-ml | ok | 2 | — |
+| jp-local-swe | ok | 1 | — |
+| jp-local-ml | ok | 3 | — |
 | mercari | ok | 2 | — |
 | pfn | ok | 4 | — |
 | rakuten | ok | 0 | — |
@@ -177,9 +177,9 @@ Only roles whose title or job description states a summer 2027 internship are li
 | wantedly | ok | 10 | — |
 | japan-dev | ok | 10 | — |
 | tokyodev | ok | 10 | — |
-| jp-global | ok | 6 | — |
+| jp-global | ok | 3 | — |
 
-Last sync: 2026-12-16T06:59:05+00:00 · requests: 96
+Last sync: 2026-12-16T22:11:17+00:00 · requests: 86
 
 </details>
 
