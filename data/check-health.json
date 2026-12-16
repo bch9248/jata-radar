@@ -1,30 +1,69 @@
 {
-  "finished_at": "2026-12-15T11:23:37+00:00",
+  "finished_at": "2026-12-16T06:59:50+00:00",
   "checks": [
     {
-      "id": "5c7af8891e74d20e",
+      "id": "a901eed081d1e463",
       "status": "open"
     },
     {
-      "id": "e75be04367674f80",
+      "id": "e7e5dade51908739",
       "status": "closed"
     },
     {
-      "id": "b5086812b04f604c",
-      "status": "closed"
-    },
-    {
-      "id": "d9c3fabd6d5e9fb2",
-      "status": "open"
-    },
-    {
-      "id": "ec161ac5884ff83b",
-      "status": "closed"
-    },
-    {
-      "id": "e6115d294c0bb03c",
+      "id": "e4322f784d2b3226",
       "status": "open",
       "error": "HTTP 429"
+    },
+    {
+      "id": "8dc2e9b363280b1c",
+      "status": "open",
+      "error": "HTTP 503"
+    },
+    {
+      "id": "218f1cdf3f1a7e89",
+      "status": "closed",
+      "error": "robots.txt unavailable; page fetch skipped"
+    },
+    {
+      "id": "0eccf8f564d66dc9",
+      "status": "closed"
+    },
+    {
+      "id": "0fe6136778ff92bb",
+      "status": "open"
+    },
+    {
+      "id": "bea4a54a38453fdc",
+      "status": "open"
+    },
+    {
+      "id": "c938c8a0c1562015",
+      "status": "open",
+      "error": "HTTP 429"
+    },
+    {
+      "id": "b74052060c65c883",
+      "status": "closed"
+    },
+    {
+      "id": "4facecc08d1e600b",
+      "status": "closed"
+    },
+    {
+      "id": "76f49df34fa4e848",
+      "status": "open"
+    },
+    {
+      "id": "8f99054370ec884a",
+      "status": "open"
+    },
+    {
+      "id": "fff230cc1cf1de24",
+      "status": "open"
+    },
+    {
+      "id": "80af2b077510f4fb",
+      "status": "open"
     }
   ],
   "deferred": 0
