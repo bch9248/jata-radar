@@ -9,7 +9,7 @@
 <p align="center">
   <img height="20" alt="Countries: Japan / Taiwan" src="https://img.shields.io/badge/Countries-Japan%20%2F%20Taiwan-22c55e?style=flat" />
   <img height="20" alt="Open roles: 9" src="https://img.shields.io/badge/Open%20roles-9-60a5fa?style=flat" />
-  <img height="20" alt="Updated: 2026-12-19" src="https://img.shields.io/badge/Updated-2026--12--19-f97316?style=flat" />
+  <img height="20" alt="Updated: 2026-12-20" src="https://img.shields.io/badge/Updated-2026--12--20-f97316?style=flat" />
   <img height="20" alt="License: MIT" src="https://img.shields.io/badge/License-MIT-eab308?style=flat" />
 </p>
 
@@ -26,8 +26,8 @@
 - [SWE — Software Engineering](./job-postings/swe.md) — 5 opportunities
 - [MLE / AI — Machine Learning & AI](./job-postings/mle_ai.md) — 1 opportunities
 - [Other Engineering](./job-postings/other.md) — 3 opportunities
-- [Closed](./job-postings/archive.md) — 89 listings
-- [Not stated as summer 2027](./job-postings/not-summer.md) — 246 internships hidden from the list
+- [Closed](./job-postings/archive.md) — 91 listings
+- [Not stated as summer 2027](./job-postings/not-summer.md) — 245 internships hidden from the list
 
 Only roles whose title or job description states a summer 2027 internship are listed. Date is the employer's posting date when published, otherwise the day this tracker first found the role.
 
@@ -99,8 +99,8 @@ Only roles whose title or job description states a summer 2027 internship are li
   <tbody>
     <tr>
       <td width="180" align="left" valign="top">Amazon</td>
-      <td width="420" align="left" valign="top">Software Dev Engineer Intern - AI - Summer 2027 - Amazon Devices &amp; Services<br /><img height="18" alt="details unverified" src="https://img.shields.io/badge/details%20unverified-eab308?style=plastic" /></td>
-      <td width="180" align="left" valign="top">🇹🇼 Taiwan</td>
+      <td width="420" align="left" valign="top">Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices &amp; Servi…<br /><img height="18" alt="details unverified" src="https://img.shields.io/badge/details%20unverified-eab308?style=plastic" /></td>
+      <td width="180" align="left" valign="top">🇹🇼 TW, TPE, Taipei</td>
       <td width="120" align="left" valign="top"><a href="https://www.amazon.jobs/jobs/10632879/apply"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 18</td>
     </tr>
@@ -155,12 +155,12 @@ Only roles whose title or job description states a summer 2027 internship are li
 | speedyapply-international | ok | 22 | — |
 | dreamwork-taiwan | ok | 48 | — |
 | tw-swe | ok | 9 | — |
-| tw-ml | ok | 1 | — |
+| tw-ml | ok | 0 | — |
 | tw-cn-swe | ok | 2 | — |
 | tw-cn-ai | ok | 1 | — |
 | 104-swe | ok | 10 | — |
 | 104-ai | ok | 9 | — |
-| cake | ok | 7 | — |
+| cake | ok | 6 | — |
 | yourator | ok | 10 | — |
 | google-tw | ok | 10 | — |
 | line-tw | ok | 8 | — |
@@ -168,7 +168,7 @@ Only roles whose title or job description states a summer 2027 internship are li
 | taiwan-companies | ok | 0 | — |
 | jp-swe | ok | 4 | — |
 | jp-ml | ok | 4 | — |
-| jp-local-swe | ok | 2 | — |
+| jp-local-swe | ok | 0 | — |
 | jp-local-ml | ok | 3 | — |
 | mercari | ok | 2 | — |
 | pfn | ok | 4 | — |
@@ -179,7 +179,7 @@ Only roles whose title or job description states a summer 2027 internship are li
 | tokyodev | ok | 10 | — |
 | jp-global | ok | 3 | — |
 
-Last sync: 2026-12-19T18:20:28+00:00 · requests: 115
+Last sync: 2026-12-20T18:17:55+00:00 · requests: 118
 
 </details>
 
