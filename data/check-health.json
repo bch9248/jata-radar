@@ -1,45 +1,43 @@
 {
-  "finished_at": "2026-12-21T22:03:24+00:00",
+  "finished_at": "2026-12-22T20:24:51+00:00",
   "checks": [
     {
-      "id": "9d509aaf58e0bc5f",
+      "id": "60d45e289478bc89",
+      "status": "open",
+      "error": "HTTP 503"
+    },
+    {
+      "id": "b5086812b04f604c",
       "status": "closed"
     },
     {
-      "id": "05dd545e548ae019",
-      "status": "closed",
-      "error": "HTTP 503"
+      "id": "d9c3fabd6d5e9fb2",
+      "status": "closed"
     },
     {
-      "id": "a150cc8becb8e161",
+      "id": "0599bc40ec048b19",
+      "status": "closed"
+    },
+    {
+      "id": "ec161ac5884ff83b",
+      "status": "closed"
+    },
+    {
+      "id": "e6115d294c0bb03c",
       "status": "open",
-      "error": "HTTP 503"
+      "error": "HTTP 403: {\"errorCode\":\"S22\",\"errorCaseId\":\"FAB075MXZ5K03T\",\"httpStatus\":403,\"message\":\"permission denied\",\"messageParams\":{}}"
     },
     {
-      "id": "270a715732a1554c",
+      "id": "80f83280d9c8debf",
       "status": "open"
     },
     {
-      "id": "8cdcc8de9c4c4341",
+      "id": "3c90edcb4ce41c5a",
       "status": "open"
     },
     {
-      "id": "2b41b68258f6a984",
+      "id": "08e641b66714dbe3",
       "status": "open"
-    },
-    {
-      "id": "9964817e7fc83bb7",
-      "status": "open"
-    },
-    {
-      "id": "d2cba2554b05cf4b",
-      "status": "open",
-      "error": "HTTP 503"
-    },
-    {
-      "id": "16ef1ac3b1e96c78",
-      "status": "open",
-      "error": "robots.txt unavailable; page fetch skipped"
     }
   ],
   "deferred": 0
