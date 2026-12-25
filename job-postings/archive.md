@@ -112,6 +112,13 @@
       <td width="120" align="left" valign="top">Aug 21</td>
     </tr>
     <tr>
+      <td width="180" align="left" valign="top">Shopback 2</td>
+      <td width="420" align="left" valign="top">Software Engineer Intern - QA<br /><img height="18" alt="year not stated" src="https://img.shields.io/badge/year%20not%20stated-eab308?style=plastic" /> <img height="18" alt="summer not stated" src="https://img.shields.io/badge/summer%20not%20stated-eab308?style=plastic" /> <img height="18" alt="details unverified" src="https://img.shields.io/badge/details%20unverified-eab308?style=plastic" /></td>
+      <td width="180" align="left" valign="top">🇹🇼 Taipei, Taiwan</td>
+      <td width="120" align="left" valign="top"><a href="https://www.dreamworkhq.com/job/3fbd42ad-42df-4972-9c64-766abdc88bdc"><img height="28" alt="apply" src="https://img.shields.io/badge/Closed-9ca3af?style=for-the-badge&logoColor=white" /></a></td>
+      <td width="120" align="left" valign="top">Aug 21</td>
+    </tr>
+    <tr>
       <td width="180" align="left" valign="top">Advanced Micro Devices, Inc</td>
       <td width="420" align="left" valign="top">2027 Undergrad Machine Learning (ML)/ Artificial Intelligence (AI) intern/co-op<br /><img height="18" alt="visa?" src="https://img.shields.io/badge/visa%3F-60a5fa?style=plastic" /></td>
       <td width="180" align="left" valign="top">Austin, Texas, United States; Boxborough, Massachusetts, United States; Fort Collins, Colorado, United States; Longmont, Colorado, United States; Rochester, New York, United States; Fishkill, New York, United States</td>
