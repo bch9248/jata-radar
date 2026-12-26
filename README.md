@@ -9,7 +9,7 @@
 <p align="center">
   <img height="20" alt="Countries: Japan / Taiwan" src="https://img.shields.io/badge/Countries-Japan%20%2F%20Taiwan-22c55e?style=flat" />
   <img height="20" alt="Open roles: 9" src="https://img.shields.io/badge/Open%20roles-9-60a5fa?style=flat" />
-  <img height="20" alt="Updated: 2026-12-25" src="https://img.shields.io/badge/Updated-2026--12--25-f97316?style=flat" />
+  <img height="20" alt="Updated: 2026-12-26" src="https://img.shields.io/badge/Updated-2026--12--26-f97316?style=flat" />
   <img height="20" alt="License: MIT" src="https://img.shields.io/badge/License-MIT-eab308?style=flat" />
 </p>
 
@@ -99,8 +99,8 @@ Only roles whose title or job description states a summer 2027 internship are li
   <tbody>
     <tr>
       <td width="180" align="left" valign="top">Amazon</td>
-      <td width="420" align="left" valign="top">Software Dev Engineer Intern - AI - Summer 2027 - Amazon Devices &amp; Services<br /><img height="18" alt="details unverified" src="https://img.shields.io/badge/details%20unverified-eab308?style=plastic" /></td>
-      <td width="180" align="left" valign="top">🇹🇼 Taiwan</td>
+      <td width="420" align="left" valign="top">Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices &amp; Servi…<br /><img height="18" alt="details unverified" src="https://img.shields.io/badge/details%20unverified-eab308?style=plastic" /></td>
+      <td width="180" align="left" valign="top">🇹🇼 TW, TPE, Taipei</td>
       <td width="120" align="left" valign="top"><a href="https://www.amazon.jobs/jobs/10632879/apply"><img height="28" alt="apply" src="https://img.shields.io/badge/Apply-f97316?style=for-the-badge&logoColor=white" /></a></td>
       <td width="120" align="left" valign="top">Dec 18</td>
     </tr>
@@ -152,14 +152,14 @@ Only roles whose title or job description states a summer 2027 internship are li
 | nvidia | error | 0 | HTTP 429 |
 | rakuten | error | 0 | HTTP 429 |
 | sony-japan | error | 0 | HTTP 429 |
-| speedyapply-international | ok | 24 | — |
+| speedyapply-international | ok | 22 | — |
 | dreamwork-taiwan | ok | 46 | — |
 | tw-swe | ok | 9 | — |
 | tw-ml | ok | 0 | — |
 | tw-cn-swe | ok | 2 | — |
 | tw-cn-ai | ok | 1 | — |
 | 104-swe | ok | 9 | — |
-| 104-ai | ok | 10 | — |
+| 104-ai | ok | 9 | — |
 | cake | ok | 10 | — |
 | yourator | ok | 10 | — |
 | google-tw | ok | 10 | — |
@@ -167,19 +167,19 @@ Only roles whose title or job description states a summer 2027 internship are li
 | amazon-tw | ok | 10 | — |
 | taiwan-companies | ok | 0 | — |
 | jp-swe | ok | 3 | — |
-| jp-ml | ok | 3 | — |
+| jp-ml | ok | 4 | — |
 | jp-local-swe | ok | 2 | — |
-| jp-local-ml | ok | 3 | — |
+| jp-local-ml | ok | 2 | — |
 | mercari | ok | 2 | — |
 | pfn | ok | 4 | — |
 | rakuten | ok | 0 | — |
-| sony | ok | 7 | — |
+| sony | ok | 6 | — |
 | wantedly | ok | 10 | — |
 | japan-dev | ok | 10 | — |
 | tokyodev | ok | 10 | — |
 | jp-global | ok | 3 | — |
 
-Last sync: 2026-12-25T19:47:49+00:00 · requests: 154
+Last sync: 2026-12-26T18:49:25+00:00 · requests: 114
 
 </details>
 
