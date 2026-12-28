@@ -1,294 +1,54 @@
 {
-  "finished_at": "2026-12-27T18:56:47+00:00",
+  "finished_at": "2026-12-28T23:47:40+00:00",
   "checks": [
     {
-      "id": "8789f2d08134efc1",
-      "status": "open",
-      "error": "HTTP 429"
+      "id": "9d509aaf58e0bc5f",
+      "status": "closed"
     },
     {
-      "id": "9990879df7f5596d",
-      "status": "open",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "2553f8ffdb2fdd5b",
+      "id": "05dd545e548ae019",
       "status": "closed",
+      "error": "robots.txt unavailable; page fetch skipped"
+    },
+    {
+      "id": "4061908c5ae6b3d5",
+      "status": "open",
       "error": "HTTP 403"
     },
     {
-      "id": "c1ffab4a4cf7aba5",
-      "status": "open"
-    },
-    {
-      "id": "d11e03fcd2738a33",
-      "status": "open"
-    },
-    {
-      "id": "a4e4469d75f62e57",
-      "status": "open"
-    },
-    {
-      "id": "e06d642d2a24cb72",
-      "status": "open"
-    },
-    {
-      "id": "749146f823696260",
-      "status": "open"
-    },
-    {
-      "id": "d24ab99d915b77ef",
-      "status": "open"
-    },
-    {
-      "id": "94e00f21f664ab57",
-      "status": "open"
-    },
-    {
-      "id": "4d7c51587959739c",
-      "status": "closed",
-      "error": "HTTP 404"
-    },
-    {
-      "id": "36585e4bcc532941",
-      "status": "closed",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "721ec94f48c6b92e",
-      "status": "open"
-    },
-    {
-      "id": "9f3357662b84469c",
-      "status": "open"
-    },
-    {
-      "id": "83e4043e7aa9ab05",
-      "status": "open"
-    },
-    {
-      "id": "5804b6112cb04b66",
+      "id": "a150cc8becb8e161",
       "status": "open",
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
-      "id": "d27630aeb484b09c",
-      "status": "closed",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "26ba249799f68d12",
-      "status": "closed"
-    },
-    {
-      "id": "2c6e24252b5cb935",
-      "status": "closed"
-    },
-    {
-      "id": "f3092ff8c47617d7",
-      "status": "closed"
-    },
-    {
-      "id": "2c16323212ca095d",
-      "status": "closed"
-    },
-    {
-      "id": "9ca4b6752abec574",
-      "status": "closed"
-    },
-    {
-      "id": "126d88d8c2d723da",
+      "id": "270a715732a1554c",
       "status": "open",
-      "error": "DNS resolution failed"
-    },
-    {
-      "id": "42c8e8a16fab7e11",
-      "status": "open"
-    },
-    {
-      "id": "3f798da790150f95",
-      "status": "open"
-    },
-    {
-      "id": "79d2629c1185917c",
-      "status": "closed",
-      "error": "HTTP 404"
-    },
-    {
-      "id": "ce62b91c80d615a1",
-      "status": "closed",
-      "error": "HTTP 403"
-    },
-    {
-      "id": "bbdf3481ac9fb003",
-      "status": "open"
-    },
-    {
-      "id": "1391f6499d8bb723",
-      "status": "closed"
-    },
-    {
-      "id": "b918e4b823686a5d",
-      "status": "open"
-    },
-    {
-      "id": "cfa2b4c216f477e1",
-      "status": "closed"
-    },
-    {
-      "id": "6b9ac7482fcf3622",
-      "status": "open"
-    },
-    {
-      "id": "7ad49ba6d7964bf1",
-      "status": "open",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "d2f0247b93f1d692",
-      "status": "open",
-      "error": "HTTP 403: {\"errorCode\":\"S22\",\"errorCaseId\":\"E20869MY67KQBL\",\"httpStatus\":403,\"message\":\"permission denied\",\"messageParams\":{}}"
-    },
-    {
-      "id": "8c5b7915146f7642",
-      "status": "open"
-    },
-    {
-      "id": "aee54542c451e071",
-      "status": "open",
-      "error": "HTTP 404: {\"errorCode\":\"HTTP_404\",\"errorCaseId\":\"17B185MY67KRH7\",\"httpStatus\":404,\"message\":\"\",\"messageParams\":{}}"
-    },
-    {
-      "id": "1e691fca0c7ba470",
-      "status": "closed",
       "error": "HTTP 410"
     },
     {
-      "id": "2805c58f987f3e12",
-      "status": "closed",
+      "id": "8cdcc8de9c4c4341",
+      "status": "open",
       "error": "HTTP 410"
     },
     {
-      "id": "595d70101a09ec6f",
-      "status": "closed",
-      "error": "HTTP 410"
-    },
-    {
-      "id": "e8fed950909c7e88",
+      "id": "f42d7063930adcec",
       "status": "open"
     },
     {
-      "id": "2a77354036c0e180",
+      "id": "2b41b68258f6a984",
       "status": "open"
     },
     {
-      "id": "0ebab1d1b338043b",
+      "id": "9964817e7fc83bb7",
       "status": "open"
     },
     {
-      "id": "c624ebbb026404b5",
-      "status": "closed"
-    },
-    {
-      "id": "91685de38ee40359",
-      "status": "closed"
-    },
-    {
-      "id": "0f6fb3e7fd3310b6",
-      "status": "open"
-    },
-    {
-      "id": "2bdfcc7d38bbe280",
-      "status": "open"
-    },
-    {
-      "id": "9b2ea3efc5c116c3",
-      "status": "open"
-    },
-    {
-      "id": "fa6fe92cbcc47119",
-      "status": "open"
-    },
-    {
-      "id": "eaa66a04a70f1a74",
-      "status": "open"
-    },
-    {
-      "id": "7bdf9c71405cbd7a",
-      "status": "closed",
+      "id": "d2cba2554b05cf4b",
+      "status": "open",
       "error": "robots.txt unavailable; page fetch skipped"
     },
     {
-      "id": "496e172f9a509f38",
-      "status": "closed"
-    },
-    {
-      "id": "d6f9a1b8176706ee",
-      "status": "closed"
-    },
-    {
-      "id": "53bf3fc2158ea39f",
-      "status": "open",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "2b3fc68f7d209a33",
-      "status": "closed"
-    },
-    {
-      "id": "1467f11787b2d8b3",
-      "status": "closed"
-    },
-    {
-      "id": "5396d16f0426c7ca",
-      "status": "closed",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "a38e4a0e45070d77",
-      "status": "open",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "0b33613edbee30a2",
-      "status": "open",
-      "error": "HTTP 429"
-    },
-    {
-      "id": "3708821c34fbe957",
-      "status": "closed"
-    },
-    {
-      "id": "6e79da45a3800081",
-      "status": "open"
-    },
-    {
-      "id": "6cad1d5f30582173",
-      "status": "closed"
-    },
-    {
-      "id": "f85640a7e8da2b72",
-      "status": "open"
-    },
-    {
-      "id": "c00335ab09a411c1",
-      "status": "unknown",
-      "error": "HTTP 403: {\"errorCode\":\"S22\",\"errorCaseId\":\"472371MY67M6X1\",\"httpStatus\":403,\"message\":\"permission denied\",\"messageParams\":{}}"
-    },
-    {
-      "id": "4fc47100a4718281",
-      "status": "closed"
-    },
-    {
-      "id": "c7159627149fe50a",
-      "status": "open"
-    },
-    {
-      "id": "77fb37caf69666c2",
-      "status": "open"
-    },
-    {
-      "id": "83e89fa20e3af342",
+      "id": "c06f96d9f00f0753",
       "status": "open"
     }
   ],
