@@ -1,54 +1,38 @@
 {
-  "finished_at": "2026-12-28T23:47:40+00:00",
+  "finished_at": "2026-12-29T21:11:50+00:00",
   "checks": [
     {
-      "id": "9d509aaf58e0bc5f",
+      "id": "60d45e289478bc89",
+      "status": "open",
+      "error": "robots.txt unavailable; page fetch skipped"
+    },
+    {
+      "id": "b5086812b04f604c",
       "status": "closed"
     },
     {
-      "id": "05dd545e548ae019",
-      "status": "closed",
-      "error": "robots.txt unavailable; page fetch skipped"
+      "id": "d9c3fabd6d5e9fb2",
+      "status": "closed"
     },
     {
-      "id": "4061908c5ae6b3d5",
+      "id": "0599bc40ec048b19",
+      "status": "closed"
+    },
+    {
+      "id": "ec161ac5884ff83b",
+      "status": "closed"
+    },
+    {
+      "id": "e6115d294c0bb03c",
       "status": "open",
-      "error": "HTTP 403"
+      "error": "HTTP 403: {\"errorCode\":\"S22\",\"errorCaseId\":\"775B50MY97BIEH\",\"httpStatus\":403,\"message\":\"permission denied\",\"messageParams\":{}}"
     },
     {
-      "id": "a150cc8becb8e161",
-      "status": "open",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "270a715732a1554c",
-      "status": "open",
-      "error": "HTTP 410"
-    },
-    {
-      "id": "8cdcc8de9c4c4341",
-      "status": "open",
-      "error": "HTTP 410"
-    },
-    {
-      "id": "f42d7063930adcec",
+      "id": "3c90edcb4ce41c5a",
       "status": "open"
     },
     {
-      "id": "2b41b68258f6a984",
-      "status": "open"
-    },
-    {
-      "id": "9964817e7fc83bb7",
-      "status": "open"
-    },
-    {
-      "id": "d2cba2554b05cf4b",
-      "status": "open",
-      "error": "robots.txt unavailable; page fetch skipped"
-    },
-    {
-      "id": "c06f96d9f00f0753",
+      "id": "d4543807469ecd91",
       "status": "open"
     }
   ],
